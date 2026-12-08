@@ -30,3 +30,8 @@ Physical AI researcher at Korea University Sejong Campus. I train Vision-Languag
 | **Everyday photo VQA** | Small-VLM ensemble under a 3B-parameter limit. | 26th of about 1,400 |
 | **Recycling sorter arm** | YOLOv5, ROS and voice control on a Jetson Nano. | mAP 95.48% |
 | **Pothole detection** | YOLO segmentation on a Raspberry Pi 4. | Accuracy 60% → 80% |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wockd05/wockd05/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/wockd05/wockd05/output/github-contribution-grid-snake.svg" alt="Contribution graph being eaten by a snake" width="100%">
+</picture>
